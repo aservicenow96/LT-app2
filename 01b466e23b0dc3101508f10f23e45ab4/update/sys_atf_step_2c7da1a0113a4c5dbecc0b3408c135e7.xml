@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description/>
+        <display_name>Create a User</display_name>
+        <inputs/>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>2</order>
+        <step_config display_value="Create a User">d9bc5f21ff6033008d3f5d9ad53bf12d</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:39</sys_created_on>
+        <sys_id>2c7da1a0113a4c5dbecc0b3408c135e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create a User</sys_name>
+        <sys_package display_value="LT App" source="x_1371958_lt_app">01b466e23b0dc3101508f10f23e45ab4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="LT App">01b466e23b0dc3101508f10f23e45ab4</sys_scope>
+        <sys_update_name>sys_atf_step_2c7da1a0113a4c5dbecc0b3408c135e7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:39</sys_updated_on>
+        <table/>
+        <test display_value="Leave Request - Manager Approval Test">c4d03807bc204e6086ab53fc8ddca946</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="delete_multiple" query="document_key=2c7da1a0113a4c5dbecc0b3408c135e7"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>2c7da1a0113a4c5dbecc0b3408c135e7</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:39</sys_created_on>
+        <sys_id>1760bc0be09442528b31a281c9b5f733</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:39</sys_updated_on>
+        <value>Worker</value>
+        <variable display_value="Last name">6f69fc4aff6433008d3f5d9ad53bf18c</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>2c7da1a0113a4c5dbecc0b3408c135e7</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:39</sys_created_on>
+        <sys_id>26c6ae203ce247579bb07031ba3f8671</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:39</sys_updated_on>
+        <value>user_name=sub.employee.atf^email=sub.employee@example.com^active=true^manager={{step['c8947c99afd340b7a027014b8540eb6a'].user}}^EQ</value>
+        <variable display_value="User field values">1778a7480f20101091d0f00c97767e03</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>2c7da1a0113a4c5dbecc0b3408c135e7</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:39</sys_created_on>
+        <sys_id>636d5cf6a32241ff9cda7d6990293870</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:39</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Impersonate this user">98c44875ffa033008d3f5d9ad53bf1fa</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>2c7da1a0113a4c5dbecc0b3408c135e7</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:39</sys_created_on>
+        <sys_id>756824964613491c86cabeb0ce8299bb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:39</sys_updated_on>
+        <value>a9dce6339d024cf989b5f3f5ab43e47a</value>
+        <variable display_value="Roles">8c07aba5ff6033008d3f5d9ad53bf13b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>2c7da1a0113a4c5dbecc0b3408c135e7</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:39</sys_created_on>
+        <sys_id>aa43f91e539d4ab3a41b1b43542c3bde</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:39</sys_updated_on>
+        <value>sys_user</value>
+        <variable display_value="Table">ff06ab840f20101091d0f00c97767e6d</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>2c7da1a0113a4c5dbecc0b3408c135e7</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:39</sys_created_on>
+        <sys_id>b96118d6f1194bd5aa209e6498785540</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:39</sys_updated_on>
+        <value/>
+        <variable display_value="Groups">b27b2b29ff6033008d3f5d9ad53bf164</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>2c7da1a0113a4c5dbecc0b3408c135e7</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:39</sys_created_on>
+        <sys_id>f7d8954765464630af8fe13299c79476</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:39</sys_updated_on>
+        <value>SubEmployee</value>
+        <variable display_value="First name">1985e0ceff2433008d3f5d9ad53bf1ba</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=2c7da1a0113a4c5dbecc0b3408c135e7"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>field_values</field>
+        <id>2c7da1a0113a4c5dbecc0b3408c135e7</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:39</sys_created_on>
+        <sys_id>2b1e84c550f545c2aed1629f796fc361</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:39</sys_updated_on>
+        <table>var__m_atf_input_variable_d9bc5f21ff6033008d3f5d9ad53bf12d</table>
+        <value>user_name=sub.employee.atf^email=sub.employee@example.com^active=true^manager={{step['c8947c99afd340b7a027014b8540eb6a'].user}}^EQ</value>
+    </sys_element_mapping>
+</record_update>

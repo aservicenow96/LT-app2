@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description/>
+        <display_name>Record Insert</display_name>
+        <inputs/>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>3</order>
+        <step_config display_value="Record Insert">14872288df60220062fe6c7a4df26319</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:41</sys_created_on>
+        <sys_id>8cba9fedeb354bd18f864f2c8d1e25ba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record Insert</sys_name>
+        <sys_package display_value="LT App" source="x_1371958_lt_app">01b466e23b0dc3101508f10f23e45ab4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="LT App">01b466e23b0dc3101508f10f23e45ab4</sys_scope>
+        <sys_update_name>sys_atf_step_8cba9fedeb354bd18f864f2c8d1e25ba</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:41</sys_updated_on>
+        <table>x_1371958_lt_app_conge</table>
+        <test display_value="Leave Request - Manager Approval Test">c4d03807bc204e6086ab53fc8ddca946</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="delete_multiple" query="document_key=8cba9fedeb354bd18f864f2c8d1e25ba"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>8cba9fedeb354bd18f864f2c8d1e25ba</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:41</sys_created_on>
+        <sys_id>3be1a91b96044b9d928f08731ab26a78</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:41</sys_updated_on>
+        <value>x_1371958_lt_app_conge</value>
+        <variable display_value="Table">90144b535320220002c6435723dc3488</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>8cba9fedeb354bd18f864f2c8d1e25ba</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:41</sys_created_on>
+        <sys_id>9b4197a02dbb430b89ba96f39e1945f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:41</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Enforce security">e6e3c7535320220002c6435723dc3496</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>8cba9fedeb354bd18f864f2c8d1e25ba</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:41</sys_created_on>
+        <sys_id>e2939ca6a6fe4673af15aee65c8f1550</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:41</sys_updated_on>
+        <value>record_successfully_inserted</value>
+        <variable display_value="Assert type">9024a37f671003007ba405225685efe5</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>8cba9fedeb354bd18f864f2c8d1e25ba</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:41</sys_created_on>
+        <sys_id>f6236066b7d745928f5a9e786f265287</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:41</sys_updated_on>
+        <value>employee={{step['2c7da1a0113a4c5dbecc0b3408c135e7'].user}}^manager={{step['c8947c99afd340b7a027014b8540eb6a'].user}}^leave_type=paid_leave^start_date=2025-10-01^end_date=2025-10-05^status=pending^employee_comment=Holiday request^EQ</value>
+        <variable display_value="Field values">dd54cf535320220002c6435723dc34fd</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=8cba9fedeb354bd18f864f2c8d1e25ba"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>field_values</field>
+        <id>8cba9fedeb354bd18f864f2c8d1e25ba</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:41</sys_created_on>
+        <sys_id>94038a1130e24d4f8d996e6b52cdb637</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:41</sys_updated_on>
+        <table>var__m_atf_input_variable_14872288df60220062fe6c7a4df26319</table>
+        <value>employee={{step['2c7da1a0113a4c5dbecc0b3408c135e7'].user}}^manager={{step['c8947c99afd340b7a027014b8540eb6a'].user}}^leave_type=paid_leave^start_date=2025-10-01^end_date=2025-10-05^status=pending^employee_comment=Holiday request^EQ</value>
+    </sys_element_mapping>
+</record_update>

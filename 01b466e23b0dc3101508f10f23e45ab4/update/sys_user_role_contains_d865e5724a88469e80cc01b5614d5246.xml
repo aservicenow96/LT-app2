@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="x_1371958_lt_app.employee" name="x_1371958_lt_app.employee">a9dce6339d024cf989b5f3f5ab43e47a</contains>
+        <role display_value="x_1371958_lt_app.manager" name="x_1371958_lt_app.manager">04c030d08c0a496c85ac89d33331cf90</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 12:50:48</sys_created_on>
+        <sys_id>d865e5724a88469e80cc01b5614d5246</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1371958_lt_app.employee.x_1371958_lt_app.manager</sys_name>
+        <sys_package display_value="LT App" source="x_1371958_lt_app">01b466e23b0dc3101508f10f23e45ab4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="LT App">01b466e23b0dc3101508f10f23e45ab4</sys_scope>
+        <sys_update_name>sys_user_role_contains_d865e5724a88469e80cc01b5614d5246</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 12:50:48</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="4d27a22a3b0dc3101508f10f23e45aac" label="Leave Request" max_length="40" name="x_1371958_lt_app_conge" type="collection">
+        <element default="javascript:global.getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" read_only="true" read_only_option="instance_configured" type="string"/>
+        <element label="Manager" max_length="32" name="manager" read_only="true" read_only_option="instance_configured" reference="sys_user" type="reference"/>
+        <element label="End Date" mandatory="true" max_length="40" name="end_date" type="glide_date"/>
+        <element label="Employee Comment" max_length="4000" name="employee_comment" type="string"/>
+        <element label="Start Date" mandatory="true" max_length="40" name="start_date" type="glide_date"/>
+        <element choice="3" default="draft" label="Status" mandatory="true" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Approved" sequence="2" value="approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="3" value="rejected"/>
+                <element inactive_on_update="false" label="Pending" sequence="1" value="pending"/>
+                <element inactive_on_update="false" label="Canceled" sequence="4" value="canceled"/>
+                <element inactive_on_update="false" label="Draft" sequence="0" value="draft"/>
+            </choice>
+        </element>
+        <element choice="1" label="Leave Type" mandatory="true" max_length="40" name="leave_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Other" sequence="3" value="other"/>
+                <element inactive_on_update="false" label="Sick Leave" sequence="2" value="sick_leave"/>
+                <element inactive_on_update="false" label="Time Off" sequence="1" value="time_off"/>
+                <element inactive_on_update="false" label="Paid Leave" sequence="0" value="paid_leave"/>
+            </choice>
+        </element>
+        <element label="Employee" mandatory="true" max_length="32" name="employee" reference="sys_user" type="reference"/>
+        <element default="0" label="Number of Days" max_length="40" name="number_of_days" read_only="true" read_only_option="instance_configured" type="integer"/>
+        <element label="Manager Comment" max_length="4000" name="manager_comment" type="string"/>
+        <index name="index">
+            <element name="employee"/>
+        </index>
+        <index name="index2">
+            <element name="manager"/>
+        </index>
+    </element>
+</database>
